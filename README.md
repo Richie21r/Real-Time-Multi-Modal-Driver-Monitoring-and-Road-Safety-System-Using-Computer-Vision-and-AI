@@ -23,10 +23,19 @@ Add the actual programming languages, frameworks and libraries used in this proj
 
 ```text
 DriverMonitoringSystem/
+│
 ├── DriverMonitoringSystem/
-├── DriverMonitoringSystem.sln
+│   ├── DriverMonitoringSystem.pyproj
+│   ├── alerts.py
+│   ├── driver_monitor.py
+│   ├── main.py
+│   ├── road_monitor.py
+│   ├── utils.py
+│   └── yolov8n.pt
+│
 ├── .gitattributes
 ├── .gitignore
+├── DriverMonitoringSystem.sln
 └── README.md
 ```
 
